@@ -13,7 +13,7 @@ export default function Hero() {
     return (
         <section
             id="home"
-            className="min-h-screen flex items-center bg-slate-950"
+            className="min-h-screen flex items-center bg-slate-950 pt-24"
         >
             <div className="max-w-7xl mx-auto px-6 grid lg:grid-cols-2 gap-16 items-center">
 
