@@ -92,20 +92,15 @@ export default function Hero() {
                         </a>
 
                         <a
-                            href="www.linkedin.com/in/najmunnaharanjum
+                            href="https://www.linkedin.com/in/najmunnaharanjum"
 
-"
+
                             target="_blank"
                         >
                             <FaLinkedin className="hover:text-cyan-400 duration-300" />
                         </a>
 
-                        <a
-                            href="https://www.facebook.com/share/14gb9hTUaQj/"
-                            target="_blank"
-                        >
-                            <FaFacebook className="hover:text-cyan-400 duration-300" />
-                        </a>
+
 
                     </div>
 

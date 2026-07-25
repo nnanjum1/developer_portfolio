@@ -92,7 +92,7 @@ export default function Footer() {
                             </a>
 
                             <a
-                                href="www.linkedin.com/in/najmunnaharanjum"
+                                href="https://www.linkedin.com/in/najmunnaharanjum"
                                 target="_blank"
                                 rel="noopener noreferrer"
                                 className="bg-slate-900 p-3 rounded-full hover:bg-cyan-500 hover:text-white transition"
@@ -100,14 +100,7 @@ export default function Footer() {
                                 <FaLinkedin size={20} />
                             </a>
 
-                            <a
-                                href="https://www.facebook.com/share/14gb9hTUaQj/"
-                                target="_blank"
-                                rel="noopener noreferrer"
-                                className="bg-slate-900 p-3 rounded-full hover:bg-cyan-500 hover:text-white transition"
-                            >
-                                <SiFacebook size={20} />
-                            </a>
+
 
                         </div>
 
