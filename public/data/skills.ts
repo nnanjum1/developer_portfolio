@@ -11,7 +11,6 @@ import {
     SiMongodb,
     SiGit,
     SiGithub,
-    SiPostman,
     SiVercel,
     SiFigma,
     SiRender,
@@ -51,7 +50,6 @@ export const skillCategories = [
         skills: [
             { name: "Git", icon: SiGit },
             { name: "GitHub", icon: SiGithub },
-            { name: "Postman", icon: SiPostman },
             { name: "Vercel", icon: SiVercel },
             { name: "Render", icon: SiRender },
             { name: "Figma", icon: SiFigma },
